@@ -29,7 +29,7 @@ pliegos técnicos, administrativos y resto de información del la licitación es
 https://www.juntadeandalucia.es/temas/contratacion-publica/perfiles-licitaciones/detalle/000000003023.html
 
 ### Pliego 2 
-La Consejería de Hacienda e Industria ha convocado una nueva licitación denominada "Suministro de licencias de productos MICROSOFT y servicios asociados" (accesible en la URL https://www.juntadeandalucia.es/temas/contratacionpublica/perfileslicitaciones/detalle/000000140314.html por la que la Junta de Andalucía va adquirir licencias Microsoft Office para su uso en los puestos de trabajo que lo requieran).
+La Consejería de Hacienda e Industria ha convocado una nueva licitación denominada "Suministro de licencias de productos MICROSOFT y servicios asociados" (accesible en la URL https://www.juntadeandalucia.es/temas/contratacion-publica/perfiles-licitaciones/detalle/000000140314.html  por la que la Junta de Andalucía va adquirir licencias Microsoft Office para su uso en los puestos de trabajo que lo requieran).
 
 ## Estudio de interoperabilidad con sistemas libres como puede ser GNU/Linux.
 No informa al respecto.
