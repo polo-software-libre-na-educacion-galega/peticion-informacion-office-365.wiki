@@ -1,6 +1,5 @@
 Benvido a  peticion-informacion-office-365 wiki!
-* [Andalucia](andalucia:index)
-* Andalucia
+* [Andalucia](Andalucia)
 * Asturias
 * Canarias
 * Castela e Leon
